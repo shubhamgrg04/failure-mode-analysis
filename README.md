@@ -19,7 +19,8 @@ Novel Failure Detection
 Queryable Failure Intelligence
 ```
 
-
+### Architecure Diagram 
+![Architecture Diagram ](architecture.png)
 
 ### Trajectory Discovery
 Two mechanisms working together to provide quick, reliable and scalable pipeline:
